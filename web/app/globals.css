@@ -1,0 +1,8 @@
+/* web/app/globals.css */
+html,
+body,
+#__next {
+    height: 100%;
+    margin: 0;
+    font-family: Inter, Roboto, -apple-system, "Segoe UI", "Helvetica Neue", Arial;
+}

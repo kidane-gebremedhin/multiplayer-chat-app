@@ -1,0 +1,7 @@
+/server/node_modules
+/server/data.sqlite
+/server/package-lock.json
+
+/web/.next
+/web/node_modules
+/web/package-lock.json
